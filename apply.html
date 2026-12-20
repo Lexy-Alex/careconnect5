@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Caregiver | CareConnect Professionals</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>(function(){try{var t=localStorage.getItem("cc_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        CareConnect Professionals
+    </div>
+
+    <div class="menu-toggle" id="menuToggle">☰</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="caregivers.html">Find Caregiver</a></li>
+        <li><a href="apply.html">Become a Caregiver</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+        <a href="login.html" class="btn-outline">Login</a>
+        <a href="register.html" class="btn-gold">Register</a>
+    </div>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>Become a Caregiver</h1>
+
+    <p>
+        Join our network of trusted childcare professionals.
+    </p>
+
+</section>
+
+<section class="application-section">
+
+    <form class="application-form" id="applyForm">
+
+        <h2>Caregiver Application Form</h2>
+
+        <input type="text"
+               placeholder="Full Name"
+               required>
+
+        <input type="email"
+               placeholder="Email Address"
+               required>
+
+        <input type="tel"
+               placeholder="Phone Number"
+               required>
+
+        <input type="text"
+               placeholder="Location"
+               required>
+
+        <input type="date"
+               id="dateOfBirth"
+               aria-label="Date of Birth"
+               required>
+
+        <input type="number"
+               placeholder="Years of Experience"
+               required>
+
+        <select id="availability" required>
+
+            <option value="">Availability</option>
+            <option>Full Time</option>
+            <option>Part Time</option>
+            <option>Live-In</option>
+            <option>Live-Out</option>
+
+        </select>
+
+        <textarea
+            rows="5"
+            placeholder="Tell us about yourself..."
+            required></textarea>
+
+        <label>Upload CV</label>
+        <input type="file" id="cvFile" accept=".pdf,.doc,.docx">
+
+        <label>Upload Government ID</label>
+        <input type="file" id="idFile" accept="image/jpeg,image/png,image/webp,.pdf">
+
+        <label>Upload Certificates</label>
+        <input type="file" id="certFile" accept="image/jpeg,image/png,image/webp,.pdf">
+
+        <hr>
+
+        <h3>Identity Verification</h3>
+
+        <label for="birthCertificate">
+            Upload Birth Certificate
+        </label>
+
+        <input type="file"
+               id="birthCertificate"
+               accept="image/jpeg,image/png,image/webp"
+               required>
+
+        <small>
+            Please upload a clear image of your birth certificate.
+            This document will only be accessible to authorised administrators.
+        </small>
+
+        <label class="consent">
+            <input type="checkbox" id="feeConsent" required>
+            <span>I understand that in my first month I receive 50% of my pay; the other 50% is CareConnect's
+            placement fee. From month two I receive my full pay directly from the family.</span>
+        </label>
+
+        <button type="submit" class="btn-gold">
+            Submit Application
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 CareConnect Professionals.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<script src="supabase.js"></script>
+<script src="care.js"></script>
+
+</body>
+</html>

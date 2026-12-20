@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | CareConnect Professionals</title>
+
+    <link rel="stylesheet" href="style.css">
+<script>(function(){try{var t=localStorage.getItem("cc_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        CareConnect Professionals
+    </div>
+<div class="menu-toggle" id="menuToggle">
+    ☰
+</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="caregivers.html">Find Caregiver</a></li>
+        <li><a href="apply.html">Become a Caregiver</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+        <a href="login.html" class="btn-outline">Login</a>
+        <a href="register.html" class="btn-gold">Register</a>
+    </div>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>Create Your Account</h1>
+
+    <p>
+        Join CareConnect Professionals today.
+    </p>
+
+</section>
+
+<section class="auth-section">
+
+    <form class="auth-form" id="registerForm">
+
+        <h2>Register</h2>
+
+        <input type="text" id="fullName" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<select id="role" required>
+            <option value="">
+                Register As
+            </option>
+
+            <option>
+                Parent / Guardian
+            </option>
+
+            <option>
+                Caregiver
+            </option>
+
+        </select>
+
+        <input type="password" id="password" placeholder="Password" required>
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+        <button
+            type="submit"
+            class="btn-gold">
+
+            Create Account
+
+        </button>
+
+        <p class="auth-link">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login Here
+            </a>
+
+        </p>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 CareConnect Professionals.
+        All Rights Reserved.
+    </p>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script  src="auth.js"></script>
+<script src="care.js"></script>
+</body>
+</html>

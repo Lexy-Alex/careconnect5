@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script>(function(){try{var t=localStorage.getItem("cc_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+CareConnect Admin
+</div>
+
+<div class="nav-buttons">
+
+<a href="index.html" class="btn-outline">
+Logout
+</a>
+
+</div>
+
+</nav>
+
+<section class="page-header">
+
+<h1>Caregiver Applications</h1>
+
+<p>
+Approve or reject new caregivers.
+</p>
+<p style="margin-top:20px"><a href="admin-bookings.html" class="btn-gold">Parents &amp; Bookings &rarr;</a></p>
+
+</section>
+
+<section class="admin-section">
+
+<table class="admin-table">
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+<th>Documents</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="applicationTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+
+<script src="admin-protect.js"></script>
+<script src="admin.js"></script>
+<script src="care.js"></script>
+</body>
+
+</html>

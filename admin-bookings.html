@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Parents &amp; Bookings | CareConnect Professionals</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script>(function(){try{var t=localStorage.getItem("cc_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+CareConnect Admin
+</div>
+
+<div class="nav-buttons">
+
+<a href="index.html" class="btn-outline">
+Logout
+</a>
+
+</div>
+
+</nav>
+
+<section class="page-header">
+    <h1>Parents &amp; Bookings</h1>
+    <p>Approve paid parents and manage booking requests.</p>
+    <p style="margin-top:20px"><a href="admin.html" class="btn-outline-light">&larr; Caregiver applications</a></p>
+</section>
+
+<section class="admin-section">
+    <h2>Parents awaiting approval</h2>
+    <table class="admin-table">
+        <thead><tr><th>Name</th><th>WhatsApp</th><th>Email</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody id="parentTable"></tbody>
+    </table>
+</section>
+
+<section class="admin-section">
+    <h2>Booking requests</h2>
+    <table class="admin-table">
+        <thead><tr><th>Parent</th><th>WhatsApp</th><th>Caregiver</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody id="bookingTable"></tbody>
+    </table>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="admin-protect.js"></script>
+<script src="admin-bookings.js"></script>
+<script src="care.js"></script>
+</body>
+</html>

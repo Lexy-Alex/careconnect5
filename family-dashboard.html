@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Family Dashboard | CareConnect Professionals</title>
+
+    <link rel="stylesheet" href="style.css">
+
+<script>(function(){try{var t=localStorage.getItem("cc_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        CareConnect Professionals
+
+    </div>
+
+    <div class="menu-toggle" id="menuToggle">
+
+        ☰
+
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="family-dashboard.html">Dashboard</a></li>
+
+        <li><a href="caregivers.html">Find Caregiver</a></li>
+
+        <li><a href="contact.html">Support</a></li>
+
+    </ul>
+
+    <div class="nav-buttons">
+
+        <a href="#" id="logoutBtn" class="btn-outline">
+
+            Logout
+
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- ================= HEADER ================= -->
+
+<section class="dashboard-header">
+
+    <h1>
+
+        Welcome,
+
+        <span id="parentName">
+
+            Parent
+
+        </span>
+
+        👋
+
+    </h1>
+
+    <p>
+
+        Manage your caregiver requests easily.
+
+    </p>
+
+</section>
+
+<section class="consult-section"><div class="consult-card" id="consultCard"></div></section>
+
+<!-- ================= STATS ================= -->
+
+<section class="dashboard-stats">
+
+    <div class="dash-card">
+
+        <h2 id="totalBookings">
+
+            0
+
+        </h2>
+
+        <p>
+
+            Booking Requests
+
+        </p>
+
+    </div>
+
+    <div class="dash-card">
+
+        <h2 id="pendingBookings">
+
+            0
+
+        </h2>
+
+        <p>
+
+            Pending
+
+        </p>
+
+    </div>
+
+    <div class="dash-card">
+
+        <h2 id="acceptedBookings">
+
+            0
+
+        </h2>
+
+        <p>
+
+            Accepted
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= ACTIONS ================= -->
+
+<section class="dashboard-actions">
+
+    <a href="caregivers.html" class="btn-gold">
+
+        Find Caregiver
+
+    </a>
+
+</section>
+
+<!-- ================= BOOKINGS ================= -->
+
+<section class="dashboard-content">
+
+<h2>
+
+My Booking Requests
+
+</h2>
+
+<table class="admin-table">
+
+<thead>
+
+<tr>
+
+<th>Caregiver</th>
+
+<th>Status</th>
+
+<th>Date</th>
+
+</tr>
+
+</thead>
+
+<tbody id="bookingTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 CareConnect Professionals.
+
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase.js"></script>
+
+<script src="family.js"></script>
+
+<script src="care.js"></script>
+
+</body>
+
+</html>
